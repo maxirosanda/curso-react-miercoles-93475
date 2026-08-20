@@ -1,0 +1,12 @@
+.navbar{
+    background-color: blueviolet;
+    display: flex;
+    justify-content: end;
+    padding: 10px;
+}
+.links{
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+    list-style: none;
+}
